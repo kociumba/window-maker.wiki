@@ -34,7 +34,7 @@ this is also why it's important to not use these id's for custom scripting becau
 
 also a pretty importan thing is that the `window-body` get styles applied to it for the movement to be possible 
 
-the styles applied are  basically this 
+the styles applied are  basically this:
 
 ```css
 .window-body {
