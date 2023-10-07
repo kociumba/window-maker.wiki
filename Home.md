@@ -1,7 +1,10 @@
 # Usage
 
 we will need to install and import the package so:
+
 `npm i window-maker` and `import { WindowConstructor } form 'window-maker'`
+
+---
 
 then we need to use the component properly (this only allows the content within it to become interactive, on it's own this is nothing)
 
