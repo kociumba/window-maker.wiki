@@ -1,5 +1,3 @@
-# Welcome to the window-maker wiki!
----
 # Usage
 
 we will need to install and import the package so:
