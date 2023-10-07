@@ -31,3 +31,15 @@ so `window-body` and `window-head` are very important
 it's good to remember that when there are more than one `WindowConstructor`'s you still only need to use the `window-body` and `window-head` id's because the component will number them accordingly and handle them separately
 
 this is also why it's important to not use these id's for custom scripting because they will be exchanged for custom numbered ones at runtime
+
+also a pretty importan thing is that the `window-body` get styles applied to it for the movement to be possible 
+
+the styles applied are  basically this 
+
+```css
+.window-body {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+```
